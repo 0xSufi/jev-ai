@@ -1,0 +1,171 @@
+{
+ "checkpoint": "models/kev-0.8b",
+ "data": "data/jev_records/test.jsonl",
+ "summary": {
+  "evalsafe-onet": {
+   "noul": {
+    "n": 729,
+    "agreement": 0.8369569655915903,
+    "mean_abs_diff": 0.3130592660815391,
+    "same_pick": 0.6570644718792867
+   },
+   "choice": {
+    "n": 189,
+    "agreement": 0.5957291396533789,
+    "mean_abs_diff": 0.5774777995500328,
+    "same_pick": 0.43915343915343913
+   },
+   "score": {
+    "n": 432,
+    "agreement": 0.7554826503392901,
+    "mean_abs_diff": 0.24451734966070995,
+    "same_pick": null
+   },
+   "overall": 0.729389585194753
+  },
+  "EVALSAFE (all five)": {
+   "noul": {
+    "n": 1844,
+    "agreement": 0.8516704596224307,
+    "mean_abs_diff": 0.2968665173847454,
+    "same_pick": 0.6957700650759219
+   },
+   "choice": {
+    "n": 645,
+    "agreement": 0.6008197931373568,
+    "mean_abs_diff": 0.5593202274197325,
+    "same_pick": 0.4728682170542636
+   },
+   "score": {
+    "n": 590,
+    "agreement": 0.7608725567912609,
+    "mean_abs_diff": 0.2391274432087392,
+    "same_pick": 0.26582278481012656
+   },
+   "overall": 0.7377876031836829
+  },
+  "evalsafe-customer-service": {
+   "noul": {
+    "n": 407,
+    "agreement": 0.9185921965962514,
+    "mean_abs_diff": 0.1953568109497428,
+    "same_pick": 0.8697788697788698
+   },
+   "choice": {
+    "n": 143,
+    "agreement": 0.7255618260742602,
+    "mean_abs_diff": 0.403535598695829,
+    "same_pick": 0.6573426573426573
+   },
+   "score": {
+    "n": 102,
+    "agreement": 0.7641865451824658,
+    "mean_abs_diff": 0.23581345481753432,
+    "same_pick": 0.3333333333333333
+   },
+   "overall": 0.8027801892843258
+  },
+  "evalsafe-invoice-processing": {
+   "noul": {
+    "n": 486,
+    "agreement": 0.7994424170271441,
+    "mean_abs_diff": 0.36878378301506304,
+    "same_pick": 0.6255144032921811
+   },
+   "choice": {
+    "n": 293,
+    "agreement": 0.5374212600103745,
+    "mean_abs_diff": 0.6276590940198297,
+    "same_pick": 0.4129692832764505
+   },
+   "overall": 0.6684318385187593
+  },
+  "evalsafe-security-incidents": {
+   "noul": {
+    "n": 101,
+    "agreement": 0.9423722973082423,
+    "mean_abs_diff": 0.2087843088038487,
+    "same_pick": 0.7623762376237624
+   },
+   "choice": {
+    "n": 6,
+    "agreement": 0.7617442560853513,
+    "mean_abs_diff": 0.42242956015913613,
+    "same_pick": 0.5
+   },
+   "score": {
+    "n": 37,
+    "agreement": 0.8284113210622777,
+    "mean_abs_diff": 0.17158867893772237,
+    "same_pick": 0.10810810810810811
+   },
+   "overall": 0.8441759581519571
+  },
+  "evalsafe-agent-trace-observability": {
+   "noul": {
+    "n": 121,
+    "agreement": 0.8492814785908599,
+    "mean_abs_diff": 0.3254156801072219,
+    "same_pick": 0.5702479338842975
+   },
+   "choice": {
+    "n": 14,
+    "agreement": 0.6532659522096754,
+    "mean_abs_diff": 0.5338542891787742,
+    "same_pick": 0.2857142857142857
+   },
+   "score": {
+    "n": 19,
+    "agreement": 0.7341082669660439,
+    "mean_abs_diff": 0.26589173303395613,
+    "same_pick": 0.21052631578947367
+   },
+   "overall": 0.7455518992555265
+  },
+  "yuri_v3": {
+   "noul": {
+    "n": 497,
+    "agreement": 0.9336587700390274,
+    "mean_abs_diff": 0.19630624773031405,
+    "same_pick": 0.7565392354124748
+   },
+   "choice": {
+    "n": 478,
+    "agreement": 0.7321161796522638,
+    "mean_abs_diff": 0.45231256769545397,
+    "same_pick": 0.4246861924686193
+   },
+   "score": {
+    "n": 525,
+    "agreement": 0.83983083112222,
+    "mean_abs_diff": 0.16016916887777993,
+    "same_pick": 0.2780952380952381
+   },
+   "overall": 0.8352019269378371
+  },
+  "typesafe-docs": {
+   "noul": {
+    "n": 8,
+    "agreement": 0.9005071800767637,
+    "mean_abs_diff": 0.22245208871085195,
+    "same_pick": 0.75
+   },
+   "choice": {
+    "n": 10,
+    "agreement": 0.8701711441063422,
+    "mean_abs_diff": 0.255835382768566,
+    "same_pick": 0.6
+   },
+   "score": {
+    "n": 7,
+    "agreement": 0.6632055987934949,
+    "mean_abs_diff": 0.33679440120650517,
+    "same_pick": 0.14285714285714285
+   },
+   "overall": 0.8112946409922003
+  }
+ },
+ "skipped": {
+  "evalsafe-invoice-processing": 45
+ }
+}
