@@ -1,0 +1,18 @@
+# environments and caches
+.venv/
+.hf/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+
+# downloaded models and source archives (see README: "Reproduce the numbers")
+models/
+data/raw/
+
+# built by tools/build_dataset.py (about 550 MB)
+data/jev_records/train.jsonl
+data/jev_records/val.jsonl
+data/jev_records/test.jsonl
+
+# training runs and server logs; the released checkpoint lives in checkpoints/
+runs/

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jev-repro"
+version = "0.1.0"
+description = "Open reproduction of TypeSafe AI's Jev System One model: wire-exact API plus a model distilled from recorded Jev answers"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "torch>=2.6,<2.9",
+    "transformers==5.17.0",
+    "peft==0.21.0",
+    "accelerate>=1.15.0",
+    "safetensors>=0.5",
+    "pydantic>=2.9",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "pyarrow>=17",
+    "numpy>=2.0",
+    "zstandard>=0.23",
+    "tiktoken",
+]
+
+[project.optional-dependencies]
+gpu = ["flash-linear-attention>=0.6", "triton>=3.7.1"]   # fast linear-attention kernels; newer GPUs need the newer Triton
+dev = ["pytest>=8", "httpx>=0.28"]
+
+[tool.setuptools]
+packages = ["jev", "jev.vendor", "jev.vendor.kev"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
